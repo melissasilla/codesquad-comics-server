@@ -1,0 +1,34 @@
+{
+  "name": "codesquad-comics-server",
+  "version": "1.0.0",
+  "description": "",
+  "homepage": "https://github.com/melissasilla/codesquad-comics-server#readme",
+  "bugs": {
+    "url": "https://github.com/melissasilla/codesquad-comics-server/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/melissasilla/codesquad-comics-server.git"
+  },
+  "license": "ISC",
+  "author": "Melissa Silla",
+  "type": "commonjs",
+  "main": "app.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "helmet": "^8.1.0"
+  },
+  "devDependencies": {
+    "morgan": "^1.10.1",
+    "nodemon": "^3.1.14"
+  },
+"scripts": {
+  "test": "echo \"Error: no test specified\" && exit 1",
+  "dev": "nodemon app.js"
+ }
+
+}
